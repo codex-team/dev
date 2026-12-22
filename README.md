@@ -14,3 +14,4 @@ Task for checking SSL cert and registry expire date for our projects domains.
 | - | - | - | - | - |
 | https://codex.so |  | Fri Feb 12 2027 17:19:07 GMT+0000 (Coordinated Universal Time) | ⚠️ | Sat Dec 18 2027 10:47:03 GMT+0000 (Coordinated Universal Time) |
 | https://editorjs.io |  | Mon Feb 08 2027 23:40:03 GMT+0000 (Coordinated Universal Time) | ⚠️ | Sun Oct 03 2027 21:00:00 GMT+0000 (Coordinated Universal Time) |
+| https://hawk.so |  | Tue Feb 09 2027 20:05:27 GMT+0000 (Coordinated Universal Time) | ⚠️ | Thu Jun 17 2027 00:00:00 GMT+0000 (Coordinated Universal Time) |
